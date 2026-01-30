@@ -1,0 +1,100 @@
+* {
+  margin: 0; padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #986a89;   
+  display: flex;
+  flex-direction: column;
+}
+
+
+.header {
+  width: 100%;
+  background-color: #56a3cd;   
+  color: #000;                
+  padding: 14px 20px;
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+.section {
+  display: flex;
+  gap: 25px;
+  padding: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+
+.coursecard {
+  width: 260px;
+  background-color: #edefea;   
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.coursecard:hover {
+  transform: translateY(-6px);
+}
+
+
+.coursecard img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+
+.coursecard h3 {
+  padding: 14px;
+  font-size: 17px;
+  color: #000;
+  text-align: center;
+}
+
+
+.coursecard p {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 14px;
+  font-size: 14px;
+  color: #333;
+}
+
+
+.coursecard p span:first-child {
+  color: #e74949;  
+  font-weight: 500;
+}
+
+
+.coursecard p span:last-child {
+  font-weight: 600;
+  color: #000;
+}
+
+
+.footer {
+  width: 100%;
+  background-color: #2196f3;
+  color: rgb(245, 225, 126);
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+}
